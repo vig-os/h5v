@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-09-29T11:58:49Z
-updated: 2026-11-30T18:36:51Z
+updated: 2026-12-05T11:35:52Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/h5v/issues/14
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-01T18:58:14.353Z
+synced: 2026-12-06T10:07:44.223Z
 ---
 
 # [Issue 14]: [Dependency Dashboard](https://github.com/vig-os/h5v/issues/14)
@@ -32,7 +32,7 @@ The following updates are awaiting their schedule. To get an update now, click o
  - [ ] <!-- unschedule-branch=renovate/itertools-0.x -->fix(deps): update rust crate itertools to 0.15.0
  - [ ] <!-- unschedule-branch=renovate/sha2-0.x -->fix(deps): update rust crate sha2 to 0.11
  - [ ] <!-- unschedule-branch=renovate/toml-0.x -->fix(deps): update rust crate toml to 0.9
- - [ ] <!-- unschedule-branch=renovate/ratatui-image-11.x -->fix(deps): update rust crate ratatui-image to v11
+ - [ ] <!-- unschedule-branch=renovate/ratatui-image-12.x -->fix(deps): update rust crate ratatui-image to v12
  - [ ] <!-- unschedule-branch=renovate/toml-1.x -->fix(deps): update rust crate toml to v1
  - [ ] <!-- unschedule-branch=renovate/lock-file-maintenance -->chore(deps): lock file maintenance
  - [ ] <!-- create-all-awaiting-schedule-prs -->🔐 **Create all awaiting schedule PRs at once** 🔐
@@ -81,7 +81,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `ndarray 0.17.1`
  - `plotters 0.3.7`
  - `ratatui 0.30.0` → [Updates: `lock file @ 0.30.2`]
- - `ratatui-image 10.0.2` → [Updates: `lock file @ 10.0.8`, `11.0.0`]
+ - `ratatui-image 10.0.2` → [Updates: `lock file @ 10.0.8`, `12.0.0`]
  - `toml 0.8` → [Updates: `0.9`, `1.0`]
  - `syntect 5.3.0`
 
