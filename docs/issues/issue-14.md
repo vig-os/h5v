@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-09-29T11:58:49Z
-updated: 2026-12-05T11:35:52Z
+updated: 2026-12-07T18:41:44Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/h5v/issues/14
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-06T10:07:44.223Z
+synced: 2026-12-08T12:59:50.034Z
 ---
 
 # [Issue 14]: [Dependency Dashboard](https://github.com/vig-os/h5v/issues/14)
@@ -24,7 +24,7 @@ This issue lists Renovate updates and detected dependencies. Read the [Dependenc
 
 The following updates are awaiting their schedule. To get an update now, click on a checkbox below.
 
- - [ ] <!-- unschedule-branch=renovate/serde_json-1.x-lockfile -->chore(deps): update rust crate serde_json to v1.0.154
+ - [ ] <!-- unschedule-branch=renovate/serde_json-1.x-lockfile -->chore(deps): update rust crate serde_json to v1.0.157
  - [ ] <!-- unschedule-branch=renovate/thiserror-2.x-lockfile -->chore(deps): update rust crate thiserror to v2.0.21
  - [ ] <!-- unschedule-branch=renovate/arboard-3.x-lockfile -->chore(deps): update rust crate arboard to v3.7.0
  - [ ] <!-- unschedule-branch=renovate/hdf5-metno-0.x -->fix(deps): update rust crate hdf5-metno to 0.15.0
@@ -57,7 +57,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `hdf5-metno 0.11.0` → [Updates: `0.15.0`]
  - `sha2 0.10` → [Updates: `0.11`]
  - `serde 1` → [Updates: `lock file @ 1.0.229`]
- - `serde_json 1.0` → [Updates: `lock file @ 1.0.154`]
+ - `serde_json 1.0` → [Updates: `lock file @ 1.0.157`]
 
 </details>
 
