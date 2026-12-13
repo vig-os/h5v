@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-09-29T11:58:49Z
-updated: 2026-12-07T18:41:44Z
+updated: 2026-12-12T18:31:29Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/h5v/issues/14
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-08T12:59:50.034Z
+synced: 2026-12-13T15:47:01.614Z
 ---
 
 # [Issue 14]: [Dependency Dashboard](https://github.com/vig-os/h5v/issues/14)
@@ -44,7 +44,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - [ ] <!-- rebase-branch=renovate/clap-4.x-lockfile -->[chore(deps): update rust crate clap to v4.6.10](../pull/16)
  - [ ] <!-- rebase-branch=renovate/ratatui-0.x-lockfile -->[chore(deps): update rust crate ratatui to v0.30.2](../pull/17)
  - [ ] <!-- rebase-branch=renovate/ratatui-image-10.x-lockfile -->[chore(deps): update rust crate ratatui-image to v10.0.8](../pull/18)
- - [ ] <!-- rebase-branch=renovate/serde-monorepo -->[chore(deps): update rust crate serde to v1.0.229](../pull/19)
+ - [ ] <!-- rebase-branch=renovate/serde-monorepo -->[chore(deps): update rust crate serde to v1.0.230](../pull/19)
  - [ ] <!-- rebase-all-open-prs -->**Click on this checkbox to rebase all open PRs at once**
 
 ## Detected Dependencies
@@ -56,7 +56,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
 
  - `hdf5-metno 0.11.0` → [Updates: `0.15.0`]
  - `sha2 0.10` → [Updates: `0.11`]
- - `serde 1` → [Updates: `lock file @ 1.0.229`]
+ - `serde 1` → [Updates: `lock file @ 1.0.230`]
  - `serde_json 1.0` → [Updates: `lock file @ 1.0.157`]
 
 </details>
