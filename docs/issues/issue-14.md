@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-09-29T11:58:49Z
-updated: 2026-12-12T18:31:29Z
+updated: 2026-12-15T00:49:55Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/h5v/issues/14
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-13T15:47:01.614Z
+synced: 2026-12-15T21:27:16.053Z
 ---
 
 # [Issue 14]: [Dependency Dashboard](https://github.com/vig-os/h5v/issues/14)
@@ -29,7 +29,7 @@ The following updates are awaiting their schedule. To get an update now, click o
  - [ ] <!-- unschedule-branch=renovate/arboard-3.x-lockfile -->chore(deps): update rust crate arboard to v3.7.0
  - [ ] <!-- unschedule-branch=renovate/hdf5-metno-0.x -->fix(deps): update rust crate hdf5-metno to 0.15.0
  - [ ] <!-- unschedule-branch=renovate/hdf5-metno-sys-0.x -->fix(deps): update rust crate hdf5-metno-sys to 0.12.0
- - [ ] <!-- unschedule-branch=renovate/itertools-0.x -->fix(deps): update rust crate itertools to 0.15.0
+ - [ ] <!-- unschedule-branch=renovate/itertools-0.x -->fix(deps): update rust crate itertools to 0.16.0
  - [ ] <!-- unschedule-branch=renovate/sha2-0.x -->fix(deps): update rust crate sha2 to 0.11
  - [ ] <!-- unschedule-branch=renovate/toml-0.x -->fix(deps): update rust crate toml to 0.9
  - [ ] <!-- unschedule-branch=renovate/ratatui-image-12.x -->fix(deps): update rust crate ratatui-image to v12
@@ -77,7 +77,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `fuzzy-matcher 0.3.7`
  - `git-version 0.3.9`
  - `image 0.25.9`
- - `itertools 0.14.0` → [Updates: `0.15.0`]
+ - `itertools 0.14.0` → [Updates: `0.16.0`]
  - `ndarray 0.17.1`
  - `plotters 0.3.7`
  - `ratatui 0.30.0` → [Updates: `lock file @ 0.30.2`]
